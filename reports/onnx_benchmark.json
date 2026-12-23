@@ -1,0 +1,30 @@
+{
+  "model_exp": "e2-imgsz960",
+  "imgsz": 960,
+  "n_test_images": 30,
+  "pt_path": "C:\\Ailab-1\\lab-03-ppe\\runs\\ppe\\e2-imgsz960\\weights\\best.pt",
+  "pt_size_mb": 6.22,
+  "onnx_path": "C:\\Ailab-1\\lab-03-ppe\\runs\\ppe\\e2-imgsz960\\weights\\best.onnx",
+  "onnx_size_mb": 12.36,
+  "max_abs_diff": 0.005707,
+  "mean_abs_diff": 1.3e-05,
+  "pt_cpu_fp32": {
+    "mean_ms": 131.493,
+    "p50_ms": 131.85,
+    "p95_ms": 135.581,
+    "fps_p50": 7.58
+  },
+  "onnx_cpu_fp32": {
+    "mean_ms": 79.979,
+    "p50_ms": 79.599,
+    "p95_ms": 83.554,
+    "fps_p50": 12.56
+  },
+  "cpu_speedup_x": 1.66,
+  "pt_gpu_fp32": {
+    "mean_ms": 16.102,
+    "p50_ms": 15.131,
+    "p95_ms": 18.438,
+    "fps_p50": 66.09
+  }
+}

@@ -1,0 +1,11 @@
+﻿exp,imgsz,device,stage,mean_ms,p50_ms,p95_ms
+e1-opora,640,NVIDIA GeForce RTX 3050 6GB Laptop GPU,decode,3.724,3.275,6.631
+e1-opora,640,NVIDIA GeForce RTX 3050 6GB Laptop GPU,resize_preprocess,4.441,4.348,4.899
+e1-opora,640,NVIDIA GeForce RTX 3050 6GB Laptop GPU,inference,6.878,6.29,10.255
+e1-opora,640,NVIDIA GeForce RTX 3050 6GB Laptop GPU,postprocess,0.957,0.998,1.54
+e1-opora,640,NVIDIA GeForce RTX 3050 6GB Laptop GPU,total,16.0,15.114,21.422
+e2-imgsz960,960,NVIDIA GeForce RTX 3050 6GB Laptop GPU,decode,3.61,3.19,6.608
+e2-imgsz960,960,NVIDIA GeForce RTX 3050 6GB Laptop GPU,resize_preprocess,9.397,9.33,9.919
+e2-imgsz960,960,NVIDIA GeForce RTX 3050 6GB Laptop GPU,inference,12.066,12.019,12.449
+e2-imgsz960,960,NVIDIA GeForce RTX 3050 6GB Laptop GPU,postprocess,1.024,1.054,1.615
+e2-imgsz960,960,NVIDIA GeForce RTX 3050 6GB Laptop GPU,total,26.097,25.631,28.928

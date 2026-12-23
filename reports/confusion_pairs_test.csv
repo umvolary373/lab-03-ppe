@@ -1,0 +1,15 @@
+﻿exp,gt_class,pred_class,count
+e1-opora,Mask,NO-Mask,2
+e1-opora,Safety Vest,NO-Safety Vest,2
+e1-opora,NO-Hardhat,Hardhat,2
+e1-opora,NO-Safety Vest,Safety Vest,2
+e1-opora,NO-Mask,Mask,1
+e1-opora,Hardhat,Person,1
+e1-opora,Person,Safety Vest,1
+e2-imgsz960,NO-Safety Vest,Safety Vest,3
+e2-imgsz960,Person,Safety Vest,3
+e2-imgsz960,Hardhat,NO-Hardhat,2
+e2-imgsz960,Safety Vest,NO-Safety Vest,2
+e2-imgsz960,NO-Hardhat,Hardhat,2
+e2-imgsz960,Mask,NO-Mask,1
+e2-imgsz960,NO-Mask,Mask,1

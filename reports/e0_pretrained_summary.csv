@@ -1,0 +1,11 @@
+﻿id,filename,group_id,gt_boxes,gt_classes,coco_n_det,coco_detections
+1,construction-1099__5d354dce.jpg,G205,1,Person,1,truck(0.44)
+2,Mask2_mov-15__96dd867e.jpg,G021,4,"NO-Hardhat,NO-Safety Vest,Mask,Person",2,person(0.90); toothbrush(0.29)
+3,IMG_0871_mp4-9__78796a51.jpg,G001,4,"NO-Hardhat,NO-Safety Vest,Mask,Person",1,person(0.93)
+4,youtube-455__c84010dd.jpg,G476,12,"Hardhat,Safety Vest,NO-Mask,Gloves,Person",2,person(0.90); person(0.40)
+5,1429-_png__d9d6b548.jpg,G058,8,"Hardhat,NO-Safety Vest,NO-Mask,Person",2,person(0.90); person(0.77)
+6,image_1004__5e4beafe.jpg,G279,2,"NO-Hardhat,Person",5,car(0.83); bus(0.43); truck(0.34); truck(0.28); truck(0.27)
+7,002682__bf966ad5.jpg,G082,24,"NO-Hardhat,NO-Safety Vest,NO-Mask,Person",6,person(0.92); person(0.91); person(0.90); person(0.88); person(0.88); person(0.82)
+8,2009_000379__9060a627.jpg,G134,4,"NO-Hardhat,NO-Safety Vest,NO-Mask,Person",3,person(0.55); person(0.39); couch(0.28)
+9,ppe_1073__700c31db.jpg,G406,39,"Hardhat,Safety Vest,NO-Mask,Person",9,person(0.89); person(0.87); person(0.82); person(0.78); person(0.73); person(0.71); person(0.68); person(0.57); backpack(0.32)
+10,2009_003991__289b15d7.jpg,G141,4,"NO-Hardhat,NO-Safety Vest,NO-Mask,Person",3,person(0.89); person(0.38); sports ball(0.32)
