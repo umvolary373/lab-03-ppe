@@ -1,0 +1,10 @@
+﻿model: yolov8n.pt
+data: configs/ppe.yaml
+epochs: 50
+imgsz: 960
+batch: 16
+seed: 42
+deterministic: true
+workers: 0
+name: e2-imgsz960
+hypothesis: "Increasing imgsz from 640 to 960 improves recall/mAP on small PPE objects at the cost of higher latency"

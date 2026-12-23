@@ -1,0 +1,14 @@
+path: C:/Ailab-1/lab-03-ppe/data/dataset
+train: train/images
+val: val/images
+test: test/images
+nc: 8
+names:
+- Hardhat
+- NO-Hardhat
+- Safety Vest
+- NO-Safety Vest
+- Mask
+- NO-Mask
+- Gloves
+- Person

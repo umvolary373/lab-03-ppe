@@ -1,0 +1,179 @@
+{
+  "names": [
+    "Hardhat",
+    "NO-Hardhat",
+    "Safety Vest",
+    "NO-Safety Vest",
+    "Mask",
+    "NO-Mask",
+    "Gloves",
+    "Person"
+  ],
+  "val_count": 109,
+  "test_count": 109,
+  "e1-opora": {
+    "imgsz": 640,
+    "best_pt": "C:\\Ailab-1\\lab-03-ppe\\runs\\ppe\\e1-opora\\weights\\best.pt",
+    "weights_mb": 6.19,
+    "train_seconds": 647.41,
+    "best_val": {
+      "best_epoch": 47,
+      "precision": 0.80896,
+      "recall": 0.53472,
+      "mAP50": 0.59919,
+      "mAP50_95": 0.3664
+    },
+    "val_opt_conf": 0.35,
+    "val_opt_f1": 0.6645,
+    "test_ultralytics": {
+      "precision": 0.79364,
+      "recall": 0.53427,
+      "mAP50": 0.5831,
+      "mAP50_95": 0.36228
+    },
+    "test_operating": {
+      "0.25": {
+        "conf_thr": 0.25,
+        "tp": 322,
+        "fp_total": 77,
+        "spurious_fp": 38,
+        "cls_err": 11,
+        "loc_err": 28,
+        "fn": 277,
+        "empty_imgs": 29,
+        "empty_fp": 7,
+        "precision": 0.807,
+        "recall": 0.5376,
+        "f1": 0.6453
+      },
+      "val_opt": {
+        "conf_thr": 0.35,
+        "tp": 311,
+        "fp_total": 48,
+        "spurious_fp": 24,
+        "cls_err": 9,
+        "loc_err": 15,
+        "fn": 288,
+        "empty_imgs": 29,
+        "empty_fp": 6,
+        "precision": 0.8663,
+        "recall": 0.5192,
+        "f1": 0.6493
+      }
+    },
+    "latency": {
+      "n_images": 109,
+      "imgsz": 640,
+      "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "decode": {
+        "mean_ms": 3.724,
+        "p50_ms": 3.275,
+        "p95_ms": 6.631
+      },
+      "resize_preprocess": {
+        "mean_ms": 4.441,
+        "p50_ms": 4.348,
+        "p95_ms": 4.899
+      },
+      "inference": {
+        "mean_ms": 6.878,
+        "p50_ms": 6.29,
+        "p95_ms": 10.255
+      },
+      "postprocess": {
+        "mean_ms": 0.957,
+        "p50_ms": 0.998,
+        "p95_ms": 1.54
+      },
+      "total": {
+        "mean_ms": 16.0,
+        "p50_ms": 15.114,
+        "p95_ms": 21.422
+      },
+      "fps_p50": 66.16
+    }
+  },
+  "e2-imgsz960": {
+    "imgsz": 960,
+    "best_pt": "C:\\Ailab-1\\lab-03-ppe\\runs\\ppe\\e2-imgsz960\\weights\\best.pt",
+    "weights_mb": 6.22,
+    "train_seconds": 1188.3,
+    "best_val": {
+      "best_epoch": 35,
+      "precision": 0.78047,
+      "recall": 0.56399,
+      "mAP50": 0.61847,
+      "mAP50_95": 0.37406
+    },
+    "val_opt_conf": 0.35,
+    "val_opt_f1": 0.6759,
+    "test_ultralytics": {
+      "precision": 0.70397,
+      "recall": 0.55921,
+      "mAP50": 0.60903,
+      "mAP50_95": 0.35435
+    },
+    "test_operating": {
+      "0.25": {
+        "conf_thr": 0.25,
+        "tp": 328,
+        "fp_total": 131,
+        "spurious_fp": 69,
+        "cls_err": 14,
+        "loc_err": 48,
+        "fn": 271,
+        "empty_imgs": 29,
+        "empty_fp": 21,
+        "precision": 0.7146,
+        "recall": 0.5476,
+        "f1": 0.62
+      },
+      "val_opt": {
+        "conf_thr": 0.35,
+        "tp": 308,
+        "fp_total": 87,
+        "spurious_fp": 43,
+        "cls_err": 13,
+        "loc_err": 31,
+        "fn": 291,
+        "empty_imgs": 29,
+        "empty_fp": 15,
+        "precision": 0.7797,
+        "recall": 0.5142,
+        "f1": 0.6197
+      }
+    },
+    "latency": {
+      "n_images": 109,
+      "imgsz": 960,
+      "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "decode": {
+        "mean_ms": 3.61,
+        "p50_ms": 3.19,
+        "p95_ms": 6.608
+      },
+      "resize_preprocess": {
+        "mean_ms": 9.397,
+        "p50_ms": 9.33,
+        "p95_ms": 9.919
+      },
+      "inference": {
+        "mean_ms": 12.066,
+        "p50_ms": 12.019,
+        "p95_ms": 12.449
+      },
+      "postprocess": {
+        "mean_ms": 1.024,
+        "p50_ms": 1.054,
+        "p95_ms": 1.615
+      },
+      "total": {
+        "mean_ms": 26.097,
+        "p50_ms": 25.631,
+        "p95_ms": 28.928
+      },
+      "fps_p50": 39.02
+    }
+  },
+  "winner_by_val": "e2-imgsz960"
+}

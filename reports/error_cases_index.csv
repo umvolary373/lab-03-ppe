@@ -1,0 +1,35 @@
+﻿gallery,rank,model,filename,n_gt,tp,fn,spurious_fp,cls_err,loc_err,confusion_pairs,min_fn_area_pct
+01_fn_missed.png,1,e2-imgsz960,3766-_png__b07ab1ba.jpg,58,10,48,9,1,11,Person->Safety Vest,0.1036
+01_fn_missed.png,2,e2-imgsz960,IMG_5846__eba79595.jpg,101,76,25,8,0,12,,0.0203
+01_fn_missed.png,3,e2-imgsz960,ka_01181_png__99aa58c9.jpg,16,1,15,0,0,0,,0.0011
+01_fn_missed.png,4,e2-imgsz960,RTX7CD4D-e1580252893876__1bcd772b.jpg,27,14,13,1,2,0,NO-Hardhat->Hardhat; NO-Hardhat->Hardhat,0.0121
+01_fn_missed.png,5,e2-imgsz960,youtube-152__b9183613.jpg,16,3,13,1,0,4,,0.0017
+01_fn_missed.png,6,e2-imgsz960,youtube-126__efc6a13d.jpg,10,2,8,0,2,0,NO-Safety Vest->Safety Vest; NO-Safety Vest->Safety Vest,0.0492
+02_fp_spurious.png,1,e2-imgsz960,construction-5-_mp4-29__09bea247.jpg,0,0,0,3,0,0,,
+02_fp_spurious.png,2,e2-imgsz960,construction-5-_mp4-98__53e4c2ff.jpg,0,0,0,3,0,0,,
+02_fp_spurious.png,3,e2-imgsz960,construction-4-_mp4-38__0e57eb80.jpg,0,0,0,3,0,0,,
+02_fp_spurious.png,4,e2-imgsz960,construction-4-_mp4-188__a24f0adc.jpg,0,0,0,3,0,0,,
+02_fp_spurious.png,5,e2-imgsz960,youtube-726__61f74f88.jpg,0,0,0,2,0,0,,
+02_fp_spurious.png,6,e2-imgsz960,youtube-448__fa799bb3.jpg,0,0,0,1,0,0,,
+03_class_confusion.png,1,e2-imgsz960,RTX7CD4D-e1580252893876__1bcd772b.jpg,27,14,13,1,2,0,NO-Hardhat->Hardhat; NO-Hardhat->Hardhat,0.0121
+03_class_confusion.png,2,e2-imgsz960,youtube-126__efc6a13d.jpg,10,2,8,0,2,0,NO-Safety Vest->Safety Vest; NO-Safety Vest->Safety Vest,0.0492
+03_class_confusion.png,3,e2-imgsz960,class1_077__ccae26da.jpg,6,5,1,0,1,0,Safety Vest->NO-Safety Vest,2.4767
+03_class_confusion.png,4,e2-imgsz960,RPReplay_Final1667001201_MP4-79__cb8306da.jpg,4,3,1,1,1,0,NO-Mask->Mask,10.5229
+03_class_confusion.png,5,e2-imgsz960,IMG_3100_mp4-17__f278928d.jpg,4,3,1,0,1,0,Mask->NO-Mask,6.8295
+03_class_confusion.png,6,e2-imgsz960,youtube-395__68244dce.jpg,4,4,0,0,1,0,Person->Safety Vest,
+04_localization_iou.png,1,e2-imgsz960,IMG_5846__eba79595.jpg,101,76,25,8,0,12,,0.0203
+04_localization_iou.png,2,e2-imgsz960,3766-_png__b07ab1ba.jpg,58,10,48,9,1,11,Person->Safety Vest,0.1036
+04_localization_iou.png,3,e2-imgsz960,youtube-152__b9183613.jpg,16,3,13,1,0,4,,0.0017
+04_localization_iou.png,4,e2-imgsz960,construction-3-_mp4-122__74854607.jpg,3,1,2,1,0,2,,0.1037
+04_localization_iou.png,5,e2-imgsz960,youtube-731__98c7f292.jpg,5,4,1,0,0,1,,0.8575
+04_localization_iou.png,6,e2-imgsz960,construction-3-_mp4-14__8dc9c83e.jpg,4,0,4,0,1,1,NO-Safety Vest->Safety Vest,0.0055
+05_small_objects.png,1,e2-imgsz960,IMG_5846__eba79595.jpg,101,76,25,8,0,12,,0.0203
+05_small_objects.png,2,e2-imgsz960,ka_01181_png__99aa58c9.jpg,16,1,15,0,0,0,,0.0011
+05_small_objects.png,3,e2-imgsz960,youtube-152__b9183613.jpg,16,3,13,1,0,4,,0.0017
+05_small_objects.png,4,e2-imgsz960,RTX7CD4D-e1580252893876__1bcd772b.jpg,27,14,13,1,2,0,NO-Hardhat->Hardhat; NO-Hardhat->Hardhat,0.0121
+05_small_objects.png,5,e2-imgsz960,youtube-61__978c7254.jpg,18,11,7,1,0,0,,0.0083
+05_small_objects.png,6,e2-imgsz960,youtube-60__a268bda7.jpg,18,13,5,0,0,0,,0.0042
+06_e1_vs_e2_diff.png,1,compare (E2 BETTER),IMG_5846__eba79595.jpg,101,E1=67/E2=76,E1=34/E2=25,E1=7/E2=8,E1=0/E2=0,E1=9/E2=12,,
+06_e1_vs_e2_diff.png,2,compare (E2 BETTER),youtube-57__c63403f1.jpg,7,E1=2/E2=5,E1=5/E2=2,E1=0/E2=0,E1=0/E2=0,E1=0/E2=0,,
+06_e1_vs_e2_diff.png,3,compare (E1 BETTER),3766-_png__b07ab1ba.jpg,58,E1=8/E2=10,E1=50/E2=48,E1=7/E2=9,E1=2/E2=1,E1=1/E2=11,,
+06_e1_vs_e2_diff.png,4,compare (E1 BETTER),construction-3-_mp4-148__050466a7.jpg,4,E1=1/E2=0,E1=3/E2=4,E1=0/E2=2,E1=0/E2=0,E1=0/E2=1,,

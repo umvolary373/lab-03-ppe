@@ -1,0 +1,10 @@
+﻿model: yolov8n.pt
+data: configs/ppe.yaml
+epochs: 50
+imgsz: 640
+batch: 16
+seed: 42
+deterministic: true
+workers: 0
+name: e1-opora
+hypothesis: "Baseline YOLOv8n at 640x640 (strictly follows lab manual E1)"
